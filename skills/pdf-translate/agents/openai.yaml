@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF Translate"
+  short_description: "Extract PDF body text and translate to Markdown"
+  default_prompt: "Use $pdf-translate to translate this PDF into a clean Markdown file."

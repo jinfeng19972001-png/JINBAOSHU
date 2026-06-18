@@ -1,0 +1,24 @@
+{
+  "provider": "mirror",
+  "mirror": {
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode",
+    "api_key": "PASTE_DASHSCOPE_API_KEY_HERE",
+    "model": "qwen3.7-plus-2026-05-26",
+    "timeout": 180
+  },
+  "supervisor": {
+    "enable_quality_check": true,
+    "enable_auto_retry": true,
+    "enable_auto_repair": true,
+    "allow_code_modification": false,
+    "allow_delete_files": false,
+    "allow_overwrite_glossary": false
+  },
+  "translation": {
+    "source_language": "English",
+    "target_language": "Chinese",
+    "style": "academic philosophy",
+    "preserve_markdown": true,
+    "do_not_translate_code_blocks": true
+  }
+}

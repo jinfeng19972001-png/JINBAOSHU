@@ -1,0 +1,4 @@
+interface:
+  display_name: "Book Translation Pipeline"
+  short_description: "Book OCR/Markdown translation workflow."
+  default_prompt: "Use the book translation pipeline skill to prepare, split, repair, translate, and audit this book project."

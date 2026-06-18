@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+*.log
+*.tmp
+*.bak
+config.json
+*.token
+*.secret
